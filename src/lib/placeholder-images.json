@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "prod_1",
+      "description": "Elegant diamond solitaire ring on a white gold band.",
+      "imageUrl": "https://images.unsplash.com/photo-1529519195486-16945f0fb37f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWFtb25kJTIwcmluZ3xlbnwwfHx8fDE3NjI3OTM1OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diamond ring"
+    },
+    {
+      "id": "prod_2",
+      "description": "A stunning necklace with a cascade of small diamonds.",
+      "imageUrl": "https://images.unsplash.com/photo-1724937721228-f7bf3df2a4d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWFtb25kJTIwbmVja2xhY2V8ZW58MHx8fHwxNzYyNzY5NDMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diamond necklace"
+    },
+    {
+      "id": "prod_3",
+      "description": "Delicate diamond stud earrings, perfect for any occasion.",
+      "imageUrl": "https://images.unsplash.com/photo-1645994044915-a67a383f7c6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkaWFtb25kJTIwZWFycmluZ3N8ZW58MHx8fHwxNzYyNzc4MzQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diamond earrings"
+    },
+    {
+      "id": "prod_4",
+      "description": "A beautiful tennis bracelet lined with brilliant-cut diamonds.",
+      "imageUrl": "https://images.unsplash.com/photo-1689397136362-dce64e557fcc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGlhbW9uZCUyMGJyYWNlbGV0fGVufDB8fHx8MTc2MjgwMjAyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diamond bracelet"
+    },
+    {
+      "id": "prod_5",
+      "description": "Vintage-style engagement ring with a central diamond and intricate details.",
+      "imageUrl": "https://images.unsplash.com/photo-1605100804567-1ffe942b5cd6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZW5nYWdlbWVudCUyMHJpbmd8ZW58MHx8fHwxNzYyODU3Mzg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "engagement ring"
+    },
+    {
+      "id": "prod_6",
+      "description": "A pendant featuring a ruby-red gemstone surrounded by a halo of diamonds.",
+      "imageUrl": "https://images.unsplash.com/photo-1758624433298-58cd64cebaad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Z2Vtc3RvbmUlMjBwZW5kYW50fGVufDB8fHx8MTc2Mjg1NzM4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gemstone pendant"
+    },
+    {
+      "id": "hero_main",
+      "description": "A closeup shot of a sparkling diamond, showing its facets.",
+      "imageUrl": "https://images.unsplash.com/photo-1666556277774-ff9b3876bd72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZGlhbW9uZCUyMGNsb3NldXB8ZW58MHx8fHwxNzYyODU3Mzg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diamond closeup"
+    },
+    {
+      "id": "try_on",
+      "description": "A woman smiling while wearing elegant diamond earrings.",
+      "imageUrl": "https://images.unsplash.com/photo-1522001947148-8b4dfe064edc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMGpld2Vscnl8ZW58MHx8fHwxNzYyODU3Mzg4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman jewelry"
+    }
+  ]
 }
